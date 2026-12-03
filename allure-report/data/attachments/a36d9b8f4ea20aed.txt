@@ -1,0 +1,22 @@
+[INFO] 12/10/2026, 7:52:33 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 7:52:33 am -Navigating to URL: /
+[SUCCESS] 12/10/2026, 7:52:35 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 7:52:35 am -Login Page opened successfully
+[INFO] 12/10/2026, 7:52:35 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 7:52:35 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 7:52:35 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 7:52:35 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 7:52:35 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 7:52:35 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:52:36 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:52:36 am -Entered User and Password sucessfully
+[INFO] 12/10/2026, 7:52:36 am -Adding product to cart: Sauce Labs Backpack1
+[ERROR] 12/10/2026, 7:52:36 am -Product not configured:❌ Sauce Labs Backpack1
+[SUCCESS] 12/10/2026, 7:52:36 am -Sauce Labs Backpack1 added to cart successfully
+[INFO] 12/10/2026, 7:52:36 am -Opening Cart to get item count
+[INFO] 12/10/2026, 7:52:36 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:52:36 am -Element clicked successfully
+[INFO] 12/10/2026, 7:52:36 am -Getting text from element
+Test failed
+Taking Screenshot
+Screenshot Attached to Allure

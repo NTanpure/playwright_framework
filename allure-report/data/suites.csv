@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","2613","Add product and Check Count","chromium","2026-10-12","passed","2026-10-12","Verify Products","ProductPage.spec.js","",""
+"","6985","Verify final Order","chromium","2026-10-12","passed","2026-10-12","Verify cart","CartPage.spec.js","",""
+"","5841","Verify cart Page","chromium","2026-10-12","passed","2026-10-12","Verify cart","CartPage.spec.js","",""
+"","2608","verify product page and Count","chromium","2026-10-12","passed","2026-10-12","Verify Products","ProductPage.spec.js","",""
+"","5841","Add product and Check Count","chromium","2026-10-12","passed","2026-10-12","Verify cart","CartPage.spec.js","",""
+"","6104","Login- Positive test case","chromium","2026-10-12","passed","2026-10-12","Login - Positive","positiveLoginpage.spec.js","",""

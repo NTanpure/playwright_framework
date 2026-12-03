@@ -1,0 +1,1289 @@
+[INFO] 10/10/2026, 8:33:31 am -Entering URL on Saucedemo
+[INFO] 10/10/2026, 8:33:31 am -Entering URL on Saucedemo
+[INFO] 10/10/2026, 8:33:32 am -Navigate to URL: /
+[INFO] 10/10/2026, 8:33:32 am -Navigate to URL: /
+[INFO] 10/10/2026, 8:33:32 am -Entering URL on Saucedemo
+[INFO] 10/10/2026, 8:33:32 am -Navigate to URL: /
+[INFO] 10/10/2026, 8:33:31 am -Entering URL on Saucedemo
+[INFO] 10/10/2026, 8:33:32 am -Navigate to URL: /
+[SUCCESS] 10/10/2026, 8:33:33 am -Login page opened Sucessfully
+[SUCCESS] 10/10/2026, 8:33:33 am -Login page opened Sucessfully
+[INFO] 10/10/2026, 8:33:33 am -Entering User and Password
+[INFO] 10/10/2026, 8:33:33 am -Entering User and Password
+[INFO] 10/10/2026, 8:33:33 am -Entering text: standard_user
+[INFO] 10/10/2026, 8:33:33 am -Entering text: standard_user
+[SUCCESS] 10/10/2026, 8:33:33 am -Login page opened Sucessfully
+[INFO] 10/10/2026, 8:33:33 am -Entering User and Password
+[INFO] 10/10/2026, 8:33:33 am -Entering text: standard_user
+[SUCCESS] 10/10/2026, 8:33:33 am -Login page opened Sucessfully
+[INFO] 10/10/2026, 8:33:33 am -Entering User and Password
+[INFO] 10/10/2026, 8:33:33 am -Entering text: standard_user
+[INFO] 10/10/2026, 8:33:33 am -Entering text: secret_sauce
+[INFO] 10/10/2026, 8:33:33 am -Entering text: secret_sauce
+[INFO] 10/10/2026, 8:33:33 am -Entering text: secret_sauce
+[INFO] 10/10/2026, 8:33:33 am -Entering text: secret_sauce
+[INFO] 10/10/2026, 8:33:34 am -Clicking on element
+[INFO] 10/10/2026, 8:33:34 am -Clicking on element
+[INFO] 10/10/2026, 8:33:34 am -Clicking on element
+[INFO] 10/10/2026, 8:33:34 am -Clicking on element
+[SUCCESS] 10/10/2026, 8:33:34 am -Element Clicked Sucessfully
+[SUCCESS] 10/10/2026, 8:33:34 am -Entered User and Password sucessfully
+[SUCCESS] 10/10/2026, 8:33:34 am -Element Clicked Sucessfully
+[SUCCESS] 10/10/2026, 8:33:34 am -Element Clicked Sucessfully
+[SUCCESS] 10/10/2026, 8:33:34 am -Entered User and Password sucessfully
+[SUCCESS] 10/10/2026, 8:33:34 am -Entered User and Password sucessfully
+[INFO] 10/10/2026, 8:33:34 am -Clicking on element
+[INFO] 10/10/2026, 8:33:34 am -verifying CartPage
+[INFO] 10/10/2026, 8:33:34 am -Clicking on element
+[SUCCESS] 10/10/2026, 8:33:34 am -Element Clicked Sucessfully
+[INFO] 10/10/2026, 8:33:34 am -Clicking on element
+[SUCCESS] 10/10/2026, 8:33:34 am -Element Clicked Sucessfully
+[INFO] 10/10/2026, 8:33:34 am -Clicking on element
+[SUCCESS] 10/10/2026, 8:33:34 am -Element Clicked Sucessfully
+[INFO] 10/10/2026, 8:33:34 am -Entering text: Virat
+[INFO] 10/10/2026, 8:33:34 am -Entering text: Kohli
+[SUCCESS] 10/10/2026, 8:33:34 am -Element Clicked Sucessfully
+[SUCCESS] 10/10/2026, 8:33:34 am -Element Clicked Sucessfully
+[SUCCESS] 10/10/2026, 8:33:34 am -Entered User and Password sucessfully
+[INFO] 10/10/2026, 8:33:34 am -Clicking on element
+[INFO] 10/10/2026, 8:33:34 am -Entering text: 400400
+[INFO] 10/10/2026, 8:33:34 am -Clicking on element
+[SUCCESS] 10/10/2026, 8:33:35 am -Element Clicked Sucessfully
+[INFO] 10/10/2026, 8:33:35 am -Getting Twext from Webpage
+[INFO] 10/10/2026, 8:33:35 am -Clicking on element
+[SUCCESS] 10/10/2026, 8:33:35 am -Element Clicked Sucessfully
+[INFO] 10/10/2026, 8:33:35 am -Getting Twext from Webpage
+[SUCCESS] 10/10/2026, 8:33:35 am -Element Clicked Sucessfully
+[INFO] 10/10/2026, 8:33:35 am -getting Cart Item count
+[INFO] 10/10/2026, 8:33:35 am -Clicking on element
+[SUCCESS] 10/10/2026, 8:33:35 am -Element Clicked Sucessfully
+[INFO] 10/10/2026, 8:33:35 am -Getting Twext from Webpage
+[INFO] 10/10/2026, 8:33:36 am -Entering URL on Saucedemo
+[INFO] 10/10/2026, 8:33:36 am -Navigate to URL: /
+[INFO] 10/10/2026, 8:33:36 am -Entering URL on Saucedemo
+[INFO] 10/10/2026, 8:33:36 am -Navigate to URL: /
+[SUCCESS] 10/10/2026, 8:33:37 am -Login page opened Sucessfully
+[INFO] 10/10/2026, 8:33:37 am -Entering User and Password
+[INFO] 10/10/2026, 8:33:37 am -Entering text: standard_user
+[SUCCESS] 10/10/2026, 8:33:37 am -Login page opened Sucessfully
+[INFO] 10/10/2026, 8:33:37 am -Entering User and Password
+[INFO] 10/10/2026, 8:33:37 am -Entering text: standard_user
+[INFO] 10/10/2026, 8:33:37 am -Entering text: secret_sauce
+[INFO] 10/10/2026, 8:33:37 am -Entering text: secret_sauce
+[INFO] 10/10/2026, 8:33:37 am -Clicking on element
+[INFO] 10/10/2026, 8:33:37 am -Clicking on element
+[SUCCESS] 10/10/2026, 8:33:37 am -Element Clicked Sucessfully
+[SUCCESS] 10/10/2026, 8:33:37 am -Entered User and Password sucessfully
+[SUCCESS] 10/10/2026, 8:33:37 am -Element Clicked Sucessfully
+[SUCCESS] 10/10/2026, 8:33:37 am -Entered User and Password sucessfully
+[INFO] 10/10/2026, 8:33:37 am -Clicking on element
+[SUCCESS] 10/10/2026, 8:33:38 am -Element Clicked Sucessfully
+[INFO] 10/10/2026, 8:33:38 am -Getting Twext from Webpage
+[INFO] 11/10/2026, 9:08:45 pm -Entering URL on Saucedemo
+[INFO] 11/10/2026, 9:08:46 pm -Navigate to URL: /
+[INFO] 11/10/2026, 9:08:45 pm -Entering URL on Saucedemo
+[INFO] 11/10/2026, 9:08:46 pm -Navigate to URL: /
+[INFO] 11/10/2026, 9:08:46 pm -Entering URL on Saucedemo
+[INFO] 11/10/2026, 9:08:46 pm -Entering URL on Saucedemo
+[INFO] 11/10/2026, 9:08:46 pm -Navigate to URL: /
+[INFO] 11/10/2026, 9:08:46 pm -Navigate to URL: /
+[SUCCESS] 11/10/2026, 9:08:47 pm -Login page opened Sucessfully
+[INFO] 11/10/2026, 9:08:47 pm -Entering User and Password
+[INFO] 11/10/2026, 9:08:47 pm -Entering text: standard_user
+[SUCCESS] 11/10/2026, 9:08:47 pm -Login page opened Sucessfully
+[INFO] 11/10/2026, 9:08:47 pm -Entering User and Password
+[INFO] 11/10/2026, 9:08:47 pm -Entering text: standard_user
+[SUCCESS] 11/10/2026, 9:08:47 pm -Login page opened Sucessfully
+[SUCCESS] 11/10/2026, 9:08:47 pm -Login page opened Sucessfully
+[INFO] 11/10/2026, 9:08:47 pm -Entering User and Password
+[INFO] 11/10/2026, 9:08:47 pm -Entering User and Password
+[INFO] 11/10/2026, 9:08:47 pm -Entering text: standard_user
+[INFO] 11/10/2026, 9:08:47 pm -Entering text: standard_user
+[INFO] 11/10/2026, 9:08:48 pm -Entering text: secret_sauce
+[INFO] 11/10/2026, 9:08:48 pm -Entering text: secret_sauce
+[INFO] 11/10/2026, 9:08:48 pm -Clicking on element
+[INFO] 11/10/2026, 9:08:48 pm -Clicking on element
+[INFO] 11/10/2026, 9:08:48 pm -Entering text: secret_sauce
+[INFO] 11/10/2026, 9:08:48 pm -Entering text: secret_sauce
+[SUCCESS] 11/10/2026, 9:08:48 pm -Element Clicked Sucessfully
+[SUCCESS] 11/10/2026, 9:08:48 pm -Entered User and Password sucessfully
+[SUCCESS] 11/10/2026, 9:08:48 pm -Element Clicked Sucessfully
+[SUCCESS] 11/10/2026, 9:08:48 pm -Entered User and Password sucessfully
+[INFO] 11/10/2026, 9:08:48 pm -Clicking on element
+[INFO] 11/10/2026, 9:08:48 pm -verifying CartPage
+[INFO] 11/10/2026, 9:08:48 pm -Clicking on element
+[INFO] 11/10/2026, 9:08:48 pm -Clicking on element
+[INFO] 11/10/2026, 9:08:48 pm -Clicking on element
+[SUCCESS] 11/10/2026, 9:08:48 pm -Element Clicked Sucessfully
+[SUCCESS] 11/10/2026, 9:08:48 pm -Element Clicked Sucessfully
+[SUCCESS] 11/10/2026, 9:08:48 pm -Entered User and Password sucessfully
+[SUCCESS] 11/10/2026, 9:08:48 pm -Element Clicked Sucessfully
+[INFO] 11/10/2026, 9:08:48 pm -getting Cart Item count
+[INFO] 11/10/2026, 9:08:48 pm -Clicking on element
+[SUCCESS] 11/10/2026, 9:08:48 pm -Element Clicked Sucessfully
+[SUCCESS] 11/10/2026, 9:08:48 pm -Entered User and Password sucessfully
+[INFO] 11/10/2026, 9:08:48 pm -Clicking on element
+[SUCCESS] 11/10/2026, 9:08:48 pm -Element Clicked Sucessfully
+[INFO] 11/10/2026, 9:08:48 pm -Getting Twext from Webpage
+[SUCCESS] 11/10/2026, 9:08:49 pm -Element Clicked Sucessfully
+[INFO] 11/10/2026, 9:08:49 pm -Clicking on element
+[SUCCESS] 11/10/2026, 9:08:49 pm -Element Clicked Sucessfully
+[INFO] 11/10/2026, 9:08:49 pm -Clicking on element
+[SUCCESS] 11/10/2026, 9:08:49 pm -Element Clicked Sucessfully
+[INFO] 11/10/2026, 9:08:49 pm -Entering text: Virat
+[INFO] 11/10/2026, 9:08:49 pm -Entering text: Kohli
+[INFO] 11/10/2026, 9:08:49 pm -Entering text: 400400
+[INFO] 11/10/2026, 9:08:49 pm -Clicking on element
+[INFO] 11/10/2026, 9:08:49 pm -Entering URL on Saucedemo
+[INFO] 11/10/2026, 9:08:49 pm -Navigate to URL: /
+[INFO] 11/10/2026, 9:08:49 pm -Entering URL on Saucedemo
+[INFO] 11/10/2026, 9:08:49 pm -Navigate to URL: /
+[SUCCESS] 11/10/2026, 9:08:49 pm -Element Clicked Sucessfully
+[INFO] 11/10/2026, 9:08:49 pm -Getting Twext from Webpage
+[INFO] 11/10/2026, 9:08:50 pm -Clicking on element
+[SUCCESS] 11/10/2026, 9:08:50 pm -Element Clicked Sucessfully
+[INFO] 11/10/2026, 9:08:50 pm -Getting Twext from Webpage
+[SUCCESS] 11/10/2026, 9:08:50 pm -Login page opened Sucessfully
+[INFO] 11/10/2026, 9:08:50 pm -Entering User and Password
+[INFO] 11/10/2026, 9:08:50 pm -Entering text: standard_user
+[SUCCESS] 11/10/2026, 9:08:50 pm -Login page opened Sucessfully
+[INFO] 11/10/2026, 9:08:50 pm -Entering User and Password
+[INFO] 11/10/2026, 9:08:50 pm -Entering text: standard_user
+[INFO] 11/10/2026, 9:08:50 pm -Entering text: secret_sauce
+[INFO] 11/10/2026, 9:08:50 pm -Clicking on element
+[SUCCESS] 11/10/2026, 9:08:50 pm -Element Clicked Sucessfully
+[SUCCESS] 11/10/2026, 9:08:50 pm -Entered User and Password sucessfully
+[INFO] 11/10/2026, 9:08:50 pm -Clicking on element
+[INFO] 11/10/2026, 9:08:50 pm -Entering text: secret_sauce
+[INFO] 11/10/2026, 9:08:50 pm -Clicking on element
+[SUCCESS] 11/10/2026, 9:08:50 pm -Element Clicked Sucessfully
+[INFO] 11/10/2026, 9:08:50 pm -Getting Twext from Webpage
+[SUCCESS] 11/10/2026, 9:08:50 pm -Element Clicked Sucessfully
+[SUCCESS] 11/10/2026, 9:08:50 pm -Entered User and Password sucessfully
+[INFO] 11/10/2026, 11:03:55 pm -Opening SauceDemo Login Page
+[INFO] 11/10/2026, 11:03:55 pm -Opening SauceDemo Login Page
+[INFO] 11/10/2026, 11:03:54 pm -Opening SauceDemo Login Page
+[INFO] 11/10/2026, 11:03:54 pm -Opening SauceDemo Login Page
+[INFO] 11/10/2026, 11:03:55 pm -Navigating to URL: /
+[INFO] 11/10/2026, 11:03:55 pm -Navigating to URL: /
+[INFO] 11/10/2026, 11:03:55 pm -Navigating to URL: /
+[INFO] 11/10/2026, 11:03:55 pm -Navigating to URL: /
+[SUCCESS] 11/10/2026, 11:03:56 pm -Successfully navigated to: /
+[SUCCESS] 11/10/2026, 11:03:56 pm -Login Page opened successfully
+[INFO] 11/10/2026, 11:03:56 pm -Attempting login with username: standard_user
+[INFO] 11/10/2026, 11:03:56 pm -Entering text: standard_user
+[SUCCESS] 11/10/2026, 11:03:56 pm -Successfully navigated to: /
+[SUCCESS] 11/10/2026, 11:03:56 pm -Login Page opened successfully
+[INFO] 11/10/2026, 11:03:56 pm -Attempting login with username: standard_user
+[INFO] 11/10/2026, 11:03:56 pm -Entering text: standard_user
+[SUCCESS] 11/10/2026, 11:03:56 pm -Successfully navigated to: /
+[SUCCESS] 11/10/2026, 11:03:56 pm -Login Page opened successfully
+[INFO] 11/10/2026, 11:03:56 pm -Attempting login with username: standard_user
+[INFO] 11/10/2026, 11:03:56 pm -Entering text: standard_user
+[SUCCESS] 11/10/2026, 11:03:56 pm -Successfully navigated to: /
+[SUCCESS] 11/10/2026, 11:03:56 pm -Login Page opened successfully
+[INFO] 11/10/2026, 11:03:56 pm -Attempting login with username: standard_user
+[INFO] 11/10/2026, 11:03:56 pm -Entering text: standard_user
+[SUCCESS] 11/10/2026, 11:03:56 pm -Text entered successfully: standard_user
+[INFO] 11/10/2026, 11:03:56 pm -Entering text: secret_sauce
+[SUCCESS] 11/10/2026, 11:03:56 pm -Text entered successfully: standard_user
+[INFO] 11/10/2026, 11:03:56 pm -Entering text: secret_sauce
+[SUCCESS] 11/10/2026, 11:03:56 pm -Text entered successfully: standard_user
+[INFO] 11/10/2026, 11:03:56 pm -Entering text: secret_sauce
+[SUCCESS] 11/10/2026, 11:03:56 pm -Text entered successfully: secret_sauce
+[INFO] 11/10/2026, 11:03:56 pm -Clicking on element
+[SUCCESS] 11/10/2026, 11:03:56 pm -Text entered successfully: standard_user
+[INFO] 11/10/2026, 11:03:56 pm -Entering text: secret_sauce
+[SUCCESS] 11/10/2026, 11:03:56 pm -Text entered successfully: secret_sauce
+[INFO] 11/10/2026, 11:03:56 pm -Clicking on element
+[SUCCESS] 11/10/2026, 11:03:56 pm -Text entered successfully: secret_sauce
+[SUCCESS] 11/10/2026, 11:03:56 pm -Text entered successfully: secret_sauce
+[INFO] 11/10/2026, 11:03:56 pm -Clicking on element
+[INFO] 11/10/2026, 11:03:56 pm -Clicking on element
+[SUCCESS] 11/10/2026, 11:03:56 pm -Element clicked successfully
+[SUCCESS] 11/10/2026, 11:03:56 pm -Entered User and Password sucessfully
+[INFO] 11/10/2026, 11:03:56 pm -Opening Cart Page
+[INFO] 11/10/2026, 11:03:56 pm -Clicking on element
+[SUCCESS] 11/10/2026, 11:03:56 pm -Element clicked successfully
+[SUCCESS] 11/10/2026, 11:03:56 pm -Entered User and Password sucessfully
+[SUCCESS] 11/10/2026, 11:03:56 pm -Element clicked successfully
+[SUCCESS] 11/10/2026, 11:03:56 pm -Entered User and Password sucessfully
+[SUCCESS] 11/10/2026, 11:03:56 pm -Element clicked successfully
+[SUCCESS] 11/10/2026, 11:03:56 pm -Entered User and Password sucessfully
+[INFO] 11/10/2026, 11:03:57 pm -Adding product to cart: Sauce Labs Backpack
+[INFO] 11/10/2026, 11:03:57 pm -Clicking on element
+[INFO] 11/10/2026, 11:03:57 pm -Adding product to cart: Sauce Labs Backpack
+[INFO] 11/10/2026, 11:03:57 pm -Clicking on element
+[SUCCESS] 11/10/2026, 11:03:57 pm -Element clicked successfully
+[SUCCESS] 11/10/2026, 11:03:57 pm -Cart Page verified successfully
+[INFO] 11/10/2026, 11:03:57 pm -Opening SauceDemo Login Page
+[INFO] 11/10/2026, 11:03:57 pm -Navigating to URL: /
+[SUCCESS] 11/10/2026, 11:03:57 pm -Element clicked successfully
+[SUCCESS] 11/10/2026, 11:03:57 pm -Sauce Labs Backpack added to cart successfully
+[INFO] 11/10/2026, 11:03:57 pm -Starting checkout process
+[SUCCESS] 11/10/2026, 11:03:57 pm -Element clicked successfully
+[INFO] 11/10/2026, 11:03:57 pm -Clicking on element
+[SUCCESS] 11/10/2026, 11:03:57 pm -Sauce Labs Backpack added to cart successfully
+[INFO] 11/10/2026, 11:03:57 pm -Opening Cart to get item count
+[INFO] 11/10/2026, 11:03:57 pm -Clicking on element
+[SUCCESS] 11/10/2026, 11:03:57 pm -Element clicked successfully
+[SUCCESS] 11/10/2026, 11:03:57 pm -Element clicked successfully
+[INFO] 11/10/2026, 11:03:57 pm -Getting text from element
+[INFO] 11/10/2026, 11:03:57 pm -Clicking on element
+[INFO] 11/10/2026, 11:03:57 pm -Cart item count: 1
+[SUCCESS] 11/10/2026, 11:03:57 pm -Successfully navigated to: /
+[SUCCESS] 11/10/2026, 11:03:57 pm -Login Page opened successfully
+[INFO] 11/10/2026, 11:03:57 pm -Attempting login with username: standard_user
+[INFO] 11/10/2026, 11:03:57 pm -Entering text: standard_user
+[SUCCESS] 11/10/2026, 11:03:58 pm -Element clicked successfully
+[SUCCESS] 11/10/2026, 11:03:58 pm -Checkout page opened successfully
+[INFO] 11/10/2026, 11:03:58 pm -Entering checkout information for: Virat Kohli 400400
+[INFO] 11/10/2026, 11:03:58 pm -Entering text: Virat
+[SUCCESS] 11/10/2026, 11:03:58 pm -Text entered successfully: Virat
+[INFO] 11/10/2026, 11:03:58 pm -Entering text: Kohli
+[SUCCESS] 11/10/2026, 11:03:58 pm -Text entered successfully: standard_user
+[INFO] 11/10/2026, 11:03:58 pm -Entering text: secret_sauce
+[SUCCESS] 11/10/2026, 11:03:58 pm -Text entered successfully: Kohli
+[INFO] 11/10/2026, 11:03:58 pm -Entering text: 400400
+[SUCCESS] 11/10/2026, 11:03:58 pm -Text entered successfully: 400400
+[INFO] 11/10/2026, 11:03:58 pm -Clicking on element
+[SUCCESS] 11/10/2026, 11:03:58 pm -Text entered successfully: secret_sauce
+[INFO] 11/10/2026, 11:03:58 pm -Clicking on element
+[INFO] 11/10/2026, 11:03:58 pm -Opening SauceDemo Login Page
+[INFO] 11/10/2026, 11:03:58 pm -Navigating to URL: /
+[SUCCESS] 11/10/2026, 11:03:58 pm -Element clicked successfully
+[SUCCESS] 11/10/2026, 11:03:58 pm -Checkout information submitted successfully
+[INFO] 11/10/2026, 11:03:58 pm -Getting final order total
+[INFO] 11/10/2026, 11:03:58 pm -Getting text from element
+[SUCCESS] 11/10/2026, 11:03:58 pm -Element clicked successfully
+[SUCCESS] 11/10/2026, 11:03:58 pm -Entered User and Password sucessfully
+[INFO] 11/10/2026, 11:03:58 pm -Verifying Product Page
+[INFO] 11/10/2026, 11:03:58 pm -Final order total: Total: $32.39
+[INFO] 11/10/2026, 11:03:58 pm -Completing the order
+[INFO] 11/10/2026, 11:03:58 pm -Clicking on element
+[SUCCESS] 11/10/2026, 11:03:58 pm -Product Page verified successfully
+[INFO] 11/10/2026, 11:03:58 pm -Getting total number of products
+[SUCCESS] 11/10/2026, 11:03:58 pm -Element clicked successfully
+[INFO] 11/10/2026, 11:03:58 pm -Getting text from element
+[SUCCESS] 11/10/2026, 11:03:58 pm -Order completed successfully: Thank you for your order!
+[SUCCESS] 11/10/2026, 11:03:58 pm -Successfully navigated to: /
+[SUCCESS] 11/10/2026, 11:03:58 pm -Login Page opened successfully
+[INFO] 11/10/2026, 11:03:58 pm -Attempting login with username: standard_user
+[INFO] 11/10/2026, 11:03:58 pm -Entering text: standard_user
+[SUCCESS] 11/10/2026, 11:03:58 pm -Text entered successfully: standard_user
+[INFO] 11/10/2026, 11:03:58 pm -Entering text: secret_sauce
+[SUCCESS] 11/10/2026, 11:03:59 pm -Text entered successfully: secret_sauce
+[INFO] 11/10/2026, 11:03:59 pm -Clicking on element
+[SUCCESS] 11/10/2026, 11:03:59 pm -Element clicked successfully
+[SUCCESS] 11/10/2026, 11:03:59 pm -Entered User and Password sucessfully
+[INFO] 11/10/2026, 11:03:59 pm -Adding product to cart: Sauce Labs Backpack
+[INFO] 11/10/2026, 11:03:59 pm -Clicking on element
+[SUCCESS] 11/10/2026, 11:03:59 pm -Element clicked successfully
+[SUCCESS] 11/10/2026, 11:03:59 pm -Sauce Labs Backpack added to cart successfully
+[INFO] 11/10/2026, 11:03:59 pm -Getting cart item count
+[INFO] 11/10/2026, 11:03:59 pm -Getting text from element
+[INFO] 11/10/2026, 11:03:59 pm -Products currently in cart: 1
+[INFO] 12/10/2026, 7:35:47 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 7:35:47 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 7:35:46 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 7:35:47 am -Navigating to URL: /
+[INFO] 12/10/2026, 7:35:47 am -Navigating to URL: /
+[INFO] 12/10/2026, 7:35:47 am -Navigating to URL: /
+[INFO] 12/10/2026, 7:35:47 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 7:35:47 am -Navigating to URL: /
+[SUCCESS] 12/10/2026, 7:35:48 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 7:35:48 am -Login Page opened successfully
+[INFO] 12/10/2026, 7:35:48 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 7:35:48 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 7:35:48 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 7:35:48 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 7:35:48 am -Login Page opened successfully
+[SUCCESS] 12/10/2026, 7:35:48 am -Login Page opened successfully
+[INFO] 12/10/2026, 7:35:48 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 7:35:48 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 7:35:48 am -Entering text: standard_user
+[INFO] 12/10/2026, 7:35:48 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 7:35:48 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 7:35:48 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 7:35:48 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 7:35:48 am -Login Page opened successfully
+[INFO] 12/10/2026, 7:35:48 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 7:35:48 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 7:35:48 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 7:35:48 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 7:35:48 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 7:35:48 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 7:35:48 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 7:35:48 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:35:48 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 7:35:48 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:35:48 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 7:35:48 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:35:48 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 7:35:48 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 7:35:48 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:35:48 am -Entered User and Password sucessfully
+[INFO] 12/10/2026, 7:35:48 am -Opening Cart Page
+[INFO] 12/10/2026, 7:35:48 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:35:48 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:35:48 am -Text entered successfully: secret_sauce
+[SUCCESS] 12/10/2026, 7:35:48 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:35:48 am -Entered User and Password sucessfully
+[INFO] 12/10/2026, 7:35:48 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:35:48 am -Entered User and Password sucessfully
+[INFO] 12/10/2026, 7:35:48 am -Adding product to cart: Sauce Labs Backpack
+[INFO] 12/10/2026, 7:35:48 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:35:49 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:35:49 am -Entered User and Password sucessfully
+[INFO] 12/10/2026, 7:35:49 am -Adding product to cart: Sauce Labs Backpack
+[INFO] 12/10/2026, 7:35:49 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:35:49 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:35:49 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:35:49 am -Sauce Labs Backpack added to cart successfully
+[INFO] 12/10/2026, 7:35:49 am -Opening Cart to get item count
+[INFO] 12/10/2026, 7:35:49 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:35:49 am -Cart Page verified successfully
+[SUCCESS] 12/10/2026, 7:35:49 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:35:49 am -Sauce Labs Backpack added to cart successfully
+[INFO] 12/10/2026, 7:35:49 am -Starting checkout process
+[INFO] 12/10/2026, 7:35:49 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:35:49 am -Element clicked successfully
+[INFO] 12/10/2026, 7:35:49 am -Getting text from element
+[SUCCESS] 12/10/2026, 7:35:49 am -Element clicked successfully
+[INFO] 12/10/2026, 7:35:49 am -Cart item count: 1
+[INFO] 12/10/2026, 7:35:49 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:35:50 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:35:50 am -Checkout page opened successfully
+[INFO] 12/10/2026, 7:35:50 am -Entering checkout information for: Virat Kohli 400400
+[INFO] 12/10/2026, 7:35:50 am -Entering text: Virat
+[SUCCESS] 12/10/2026, 7:35:50 am -Text entered successfully: Virat
+[INFO] 12/10/2026, 7:35:50 am -Entering text: Kohli
+[SUCCESS] 12/10/2026, 7:35:50 am -Text entered successfully: Kohli
+[INFO] 12/10/2026, 7:35:50 am -Entering text: 400400
+[SUCCESS] 12/10/2026, 7:35:50 am -Text entered successfully: 400400
+[INFO] 12/10/2026, 7:35:50 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:35:50 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:35:50 am -Checkout information submitted successfully
+[INFO] 12/10/2026, 7:35:50 am -Getting final order total
+[INFO] 12/10/2026, 7:35:50 am -Getting text from element
+[INFO] 12/10/2026, 7:35:50 am -Final order total: Total: $32.39
+[INFO] 12/10/2026, 7:35:50 am -Completing the order
+[INFO] 12/10/2026, 7:35:50 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:35:50 am -Element clicked successfully
+[INFO] 12/10/2026, 7:35:50 am -Getting text from element
+[SUCCESS] 12/10/2026, 7:35:50 am -Order completed successfully: Thank you for your order!
+[INFO] 12/10/2026, 7:35:51 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 7:35:51 am -Navigating to URL: /
+[INFO] 12/10/2026, 7:35:52 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 7:35:52 am -Navigating to URL: /
+[SUCCESS] 12/10/2026, 7:35:52 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 7:35:52 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 7:35:52 am -Login Page opened successfully
+[INFO] 12/10/2026, 7:35:52 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 7:35:52 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 7:35:52 am -Login Page opened successfully
+[INFO] 12/10/2026, 7:35:52 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 7:35:52 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 7:35:53 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 7:35:53 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 7:35:53 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 7:35:53 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:35:53 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 7:35:53 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 7:35:53 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 7:35:53 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:35:53 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:35:53 am -Entered User and Password sucessfully
+[INFO] 12/10/2026, 7:35:53 am -Adding product to cart: Sauce Labs Backpack
+[INFO] 12/10/2026, 7:35:53 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:35:53 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:35:53 am -Sauce Labs Backpack added to cart successfully
+[INFO] 12/10/2026, 7:35:53 am -Getting cart item count
+[INFO] 12/10/2026, 7:35:53 am -Getting text from element
+[SUCCESS] 12/10/2026, 7:35:53 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:35:53 am -Entered User and Password sucessfully
+[INFO] 12/10/2026, 7:35:53 am -Products currently in cart: 1
+[INFO] 12/10/2026, 7:35:53 am -Verifying Product Page
+[SUCCESS] 12/10/2026, 7:35:53 am -Product Page verified successfully
+[INFO] 12/10/2026, 7:35:53 am -Getting total number of products
+[INFO] 12/10/2026, 7:39:20 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 7:39:20 am -Navigating to URL: /
+[INFO] 12/10/2026, 7:39:20 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 7:39:20 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 7:39:20 am -Navigating to URL: /
+[INFO] 12/10/2026, 7:39:20 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 7:39:20 am -Navigating to URL: /
+[INFO] 12/10/2026, 7:39:20 am -Navigating to URL: /
+[SUCCESS] 12/10/2026, 7:39:21 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 7:39:21 am -Login Page opened successfully
+[INFO] 12/10/2026, 7:39:21 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 7:39:21 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 7:39:21 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 7:39:21 am -Login Page opened successfully
+[INFO] 12/10/2026, 7:39:21 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 7:39:21 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 7:39:21 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 7:39:21 am -Login Page opened successfully
+[INFO] 12/10/2026, 7:39:21 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 7:39:21 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 7:39:21 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 7:39:21 am -Login Page opened successfully
+[INFO] 12/10/2026, 7:39:21 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 7:39:21 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 7:39:22 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 7:39:22 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 7:39:22 am -Text entered successfully: standard_user
+[SUCCESS] 12/10/2026, 7:39:22 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 7:39:22 am -Entering text: secret_sauce
+[INFO] 12/10/2026, 7:39:22 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 7:39:22 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 7:39:22 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 7:39:22 am -Text entered successfully: secret_sauce
+[SUCCESS] 12/10/2026, 7:39:22 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 7:39:22 am -Clicking on element
+[INFO] 12/10/2026, 7:39:22 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:39:22 am -Text entered successfully: secret_sauce
+[SUCCESS] 12/10/2026, 7:39:22 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 7:39:22 am -Clicking on element
+[INFO] 12/10/2026, 7:39:22 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:39:23 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:39:23 am -Entered User and Password sucessfully
+[INFO] 12/10/2026, 7:39:23 am -Adding product to cart: Sauce Labs Backpack
+[INFO] 12/10/2026, 7:39:23 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:39:23 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:39:23 am -Entered User and Password sucessfully
+[SUCCESS] 12/10/2026, 7:39:23 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:39:23 am -Entered User and Password sucessfully
+[SUCCESS] 12/10/2026, 7:39:23 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:39:23 am -Entered User and Password sucessfully
+[INFO] 12/10/2026, 7:39:23 am -Opening Cart Page
+[INFO] 12/10/2026, 7:39:23 am -Clicking on element
+[INFO] 12/10/2026, 7:39:23 am -Adding product to cart: Sauce Labs Backpack
+[INFO] 12/10/2026, 7:39:23 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:39:23 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:39:23 am -Sauce Labs Backpack added to cart successfully
+[SUCCESS] 12/10/2026, 7:39:23 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:39:23 am -Sauce Labs Backpack added to cart successfully
+[INFO] 12/10/2026, 7:39:23 am -Starting checkout process
+[INFO] 12/10/2026, 7:39:23 am -Clicking on element
+[INFO] 12/10/2026, 7:39:23 am -Opening Cart to get item count
+[INFO] 12/10/2026, 7:39:23 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:39:23 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:39:23 am -Cart Page verified successfully
+[SUCCESS] 12/10/2026, 7:39:23 am -Element clicked successfully
+[INFO] 12/10/2026, 7:39:23 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:39:23 am -Element clicked successfully
+[INFO] 12/10/2026, 7:39:23 am -Getting text from element
+[INFO] 12/10/2026, 7:39:23 am -Cart item count: 1
+[SUCCESS] 12/10/2026, 7:39:23 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:39:23 am -Checkout page opened successfully
+[INFO] 12/10/2026, 7:39:23 am -Entering checkout information for: Virat Kohli 400400
+[INFO] 12/10/2026, 7:39:23 am -Entering text: Virat
+[SUCCESS] 12/10/2026, 7:39:23 am -Text entered successfully: Virat
+[INFO] 12/10/2026, 7:39:23 am -Entering text: Kohli
+[SUCCESS] 12/10/2026, 7:39:24 am -Text entered successfully: Kohli
+[INFO] 12/10/2026, 7:39:24 am -Entering text: 400400
+[SUCCESS] 12/10/2026, 7:39:24 am -Text entered successfully: 400400
+[INFO] 12/10/2026, 7:39:24 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:39:24 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:39:24 am -Checkout information submitted successfully
+[INFO] 12/10/2026, 7:39:24 am -Getting final order total
+[INFO] 12/10/2026, 7:39:24 am -Getting text from element
+[INFO] 12/10/2026, 7:39:24 am -Final order total: Total: $32.39
+[INFO] 12/10/2026, 7:39:24 am -Completing the order
+[INFO] 12/10/2026, 7:39:24 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:39:24 am -Element clicked successfully
+[INFO] 12/10/2026, 7:39:24 am -Getting text from element
+[SUCCESS] 12/10/2026, 7:39:24 am -Order completed successfully: Thank you for your order!
+[INFO] 12/10/2026, 7:39:24 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 7:39:24 am -Navigating to URL: /
+[SUCCESS] 12/10/2026, 7:39:25 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 7:39:25 am -Login Page opened successfully
+[INFO] 12/10/2026, 7:39:25 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 7:39:25 am -Entering text: standard_user
+[INFO] 12/10/2026, 7:39:25 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 7:39:25 am -Navigating to URL: /
+[SUCCESS] 12/10/2026, 7:39:25 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 7:39:25 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 7:39:25 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 7:39:25 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:39:25 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:39:25 am -Entered User and Password sucessfully
+[INFO] 12/10/2026, 7:39:25 am -Verifying Product Page
+[SUCCESS] 12/10/2026, 7:39:25 am -Product Page verified successfully
+[INFO] 12/10/2026, 7:39:25 am -Getting total number of products
+[SUCCESS] 12/10/2026, 7:39:25 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 7:39:25 am -Login Page opened successfully
+[INFO] 12/10/2026, 7:39:25 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 7:39:25 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 7:39:26 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 7:39:26 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 7:39:26 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 7:39:26 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:39:26 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:39:26 am -Entered User and Password sucessfully
+[INFO] 12/10/2026, 7:39:26 am -Adding product to cart: Sauce Labs Backpack
+[INFO] 12/10/2026, 7:39:26 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:39:26 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:39:26 am -Sauce Labs Backpack added to cart successfully
+[INFO] 12/10/2026, 7:39:26 am -Getting cart item count
+[INFO] 12/10/2026, 7:39:26 am -Getting text from element
+[INFO] 12/10/2026, 7:39:26 am -Products currently in cart: 1
+[INFO] 12/10/2026, 7:45:01 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 7:45:01 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 7:45:01 am -Navigating to URL: /
+[INFO] 12/10/2026, 7:45:01 am -Navigating to URL: /
+[INFO] 12/10/2026, 7:45:01 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 7:45:01 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 7:45:01 am -Navigating to URL: /
+[INFO] 12/10/2026, 7:45:01 am -Navigating to URL: /
+[SUCCESS] 12/10/2026, 7:45:02 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 7:45:02 am -Login Page opened successfully
+[INFO] 12/10/2026, 7:45:02 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 7:45:02 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 7:45:02 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 7:45:02 am -Login Page opened successfully
+[INFO] 12/10/2026, 7:45:02 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 7:45:02 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 7:45:02 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 7:45:02 am -Login Page opened successfully
+[INFO] 12/10/2026, 7:45:02 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 7:45:02 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 7:45:02 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 7:45:02 am -Login Page opened successfully
+[INFO] 12/10/2026, 7:45:02 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 7:45:02 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 7:45:02 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 7:45:02 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 7:45:02 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 7:45:02 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 7:45:02 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 7:45:02 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:45:03 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 7:45:03 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 7:45:03 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 7:45:03 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:45:03 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 7:45:03 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:45:03 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 7:45:03 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 7:45:04 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 7:45:04 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:45:04 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:45:04 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:45:04 am -Entered User and Password sucessfully
+[SUCCESS] 12/10/2026, 7:45:04 am -Entered User and Password sucessfully
+[INFO] 12/10/2026, 7:45:04 am -Opening Cart Page
+[INFO] 12/10/2026, 7:45:04 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:45:04 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:45:04 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:45:04 am -Entered User and Password sucessfully
+[SUCCESS] 12/10/2026, 7:45:04 am -Entered User and Password sucessfully
+[INFO] 12/10/2026, 7:45:04 am -Adding product to cart: Sauce Labs Backpack
+[INFO] 12/10/2026, 7:45:04 am -Clicking on element
+[INFO] 12/10/2026, 7:45:04 am -Adding product to cart: Sauce Labs Backpack
+[INFO] 12/10/2026, 7:45:04 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:45:04 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:45:04 am -Sauce Labs Backpack added to cart successfully
+[INFO] 12/10/2026, 7:45:04 am -Opening Cart to get item count
+[INFO] 12/10/2026, 7:45:04 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:45:04 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:45:04 am -Sauce Labs Backpack added to cart successfully
+[INFO] 12/10/2026, 7:45:04 am -Starting checkout process
+[INFO] 12/10/2026, 7:45:04 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:45:05 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:45:05 am -Cart Page verified successfully
+[SUCCESS] 12/10/2026, 7:45:05 am -Element clicked successfully
+[INFO] 12/10/2026, 7:45:05 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:45:05 am -Element clicked successfully
+[INFO] 12/10/2026, 7:45:05 am -Getting text from element
+[INFO] 12/10/2026, 7:45:05 am -Cart item count: 1
+[SUCCESS] 12/10/2026, 7:45:05 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:45:05 am -Checkout page opened successfully
+[INFO] 12/10/2026, 7:45:05 am -Entering checkout information for: Virat Kohli 400400
+[INFO] 12/10/2026, 7:45:05 am -Entering text: Virat
+[SUCCESS] 12/10/2026, 7:45:05 am -Text entered successfully: Virat
+[INFO] 12/10/2026, 7:45:05 am -Entering text: Kohli
+[SUCCESS] 12/10/2026, 7:45:05 am -Text entered successfully: Kohli
+[INFO] 12/10/2026, 7:45:05 am -Entering text: 400400
+[SUCCESS] 12/10/2026, 7:45:05 am -Text entered successfully: 400400
+[INFO] 12/10/2026, 7:45:05 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:45:05 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:45:05 am -Checkout information submitted successfully
+[INFO] 12/10/2026, 7:45:05 am -Getting final order total
+[INFO] 12/10/2026, 7:45:05 am -Getting text from element
+[INFO] 12/10/2026, 7:45:05 am -Final order total: Total: $32.39
+[INFO] 12/10/2026, 7:45:05 am -Completing the order
+[INFO] 12/10/2026, 7:45:05 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:45:06 am -Element clicked successfully
+[INFO] 12/10/2026, 7:45:06 am -Getting text from element
+[SUCCESS] 12/10/2026, 7:45:06 am -Order completed successfully: Thank you for your order!
+[INFO] 12/10/2026, 7:45:07 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 7:45:07 am -Navigating to URL: /
+[SUCCESS] 12/10/2026, 7:45:07 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 7:45:07 am -Login Page opened successfully
+[INFO] 12/10/2026, 7:45:07 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 7:45:07 am -Entering text: standard_user
+[INFO] 12/10/2026, 7:45:07 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 7:45:07 am -Navigating to URL: /
+[SUCCESS] 12/10/2026, 7:45:07 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 7:45:07 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 7:45:07 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 7:45:07 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:45:07 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:45:07 am -Entered User and Password sucessfully
+[INFO] 12/10/2026, 7:45:07 am -Verifying Product Page
+[SUCCESS] 12/10/2026, 7:45:07 am -Product Page verified successfully
+[INFO] 12/10/2026, 7:45:07 am -Getting total number of products
+[SUCCESS] 12/10/2026, 7:45:07 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 7:45:07 am -Login Page opened successfully
+[INFO] 12/10/2026, 7:45:07 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 7:45:07 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 7:45:08 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 7:45:08 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 7:45:08 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 7:45:08 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:45:08 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:45:08 am -Entered User and Password sucessfully
+[INFO] 12/10/2026, 7:45:08 am -Adding product to cart: Sauce Labs Backpack
+[INFO] 12/10/2026, 7:45:08 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:45:08 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:45:08 am -Sauce Labs Backpack added to cart successfully
+[INFO] 12/10/2026, 7:45:08 am -Getting cart item count
+[INFO] 12/10/2026, 7:45:08 am -Getting text from element
+[INFO] 12/10/2026, 7:45:08 am -Products currently in cart: 1
+[INFO] 12/10/2026, 7:46:59 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 7:46:59 am -Navigating to URL: /
+[INFO] 12/10/2026, 7:46:59 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 7:46:59 am -Navigating to URL: /
+[INFO] 12/10/2026, 7:46:59 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 7:46:59 am -Navigating to URL: /
+[SUCCESS] 12/10/2026, 7:46:59 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 7:46:59 am -Login Page opened successfully
+[INFO] 12/10/2026, 7:46:59 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 7:46:59 am -Entering text: standard_user
+[INFO] 12/10/2026, 7:46:59 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 7:46:59 am -Navigating to URL: /
+[SUCCESS] 12/10/2026, 7:46:59 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 7:46:59 am -Login Page opened successfully
+[INFO] 12/10/2026, 7:46:59 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 7:46:59 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 7:46:59 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 7:46:59 am -Login Page opened successfully
+[INFO] 12/10/2026, 7:46:59 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 7:46:59 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 7:47:00 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 7:47:00 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 7:47:00 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 7:47:00 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 7:47:00 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 7:47:00 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:47:00 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 7:47:00 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 7:47:00 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 7:47:00 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:47:00 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 7:47:00 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:47:00 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:47:00 am -Entered User and Password sucessfully
+[SUCCESS] 12/10/2026, 7:47:00 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:47:00 am -Entered User and Password sucessfully
+[SUCCESS] 12/10/2026, 7:47:00 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:47:00 am -Entered User and Password sucessfully
+[INFO] 12/10/2026, 7:47:00 am -Opening Cart Page
+[INFO] 12/10/2026, 7:47:00 am -Clicking on element
+[INFO] 12/10/2026, 7:47:00 am -Adding product to cart: Sauce Labs Backpack
+[INFO] 12/10/2026, 7:47:00 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:47:00 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:47:00 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:47:00 am -Sauce Labs Backpack added to cart successfully
+[INFO] 12/10/2026, 7:47:00 am -Starting checkout process
+[INFO] 12/10/2026, 7:47:00 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:47:00 am -Cart Page verified successfully
+[SUCCESS] 12/10/2026, 7:47:00 am -Element clicked successfully
+[INFO] 12/10/2026, 7:47:00 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:47:01 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:47:01 am -Checkout page opened successfully
+[INFO] 12/10/2026, 7:47:01 am -Entering checkout information for: Virat Kohli 400400
+[INFO] 12/10/2026, 7:47:01 am -Entering text: Virat
+[SUCCESS] 12/10/2026, 7:47:01 am -Text entered successfully: Virat
+[INFO] 12/10/2026, 7:47:01 am -Entering text: Kohli
+[SUCCESS] 12/10/2026, 7:47:01 am -Text entered successfully: Kohli
+[INFO] 12/10/2026, 7:47:01 am -Entering text: 400400
+[SUCCESS] 12/10/2026, 7:47:01 am -Text entered successfully: 400400
+[INFO] 12/10/2026, 7:47:01 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:47:01 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:47:01 am -Checkout information submitted successfully
+[INFO] 12/10/2026, 7:47:01 am -Getting final order total
+[INFO] 12/10/2026, 7:47:01 am -Getting text from element
+[INFO] 12/10/2026, 7:47:01 am -Final order total: Total: $32.39
+[INFO] 12/10/2026, 7:47:01 am -Completing the order
+[INFO] 12/10/2026, 7:47:01 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:47:01 am -Element clicked successfully
+[INFO] 12/10/2026, 7:47:01 am -Getting text from element
+[SUCCESS] 12/10/2026, 7:47:01 am -Order completed successfully: Thank you for your order!
+[SUCCESS] 12/10/2026, 7:47:01 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 7:47:01 am -Login Page opened successfully
+[INFO] 12/10/2026, 7:47:01 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 7:47:01 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 7:47:02 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 7:47:02 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 7:47:02 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 7:47:02 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:47:02 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:47:02 am -Entered User and Password sucessfully
+[INFO] 12/10/2026, 7:47:02 am -Adding product to cart: Sauce Labs Backpack
+[INFO] 12/10/2026, 7:47:02 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:47:02 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:47:02 am -Sauce Labs Backpack added to cart successfully
+[INFO] 12/10/2026, 7:47:02 am -Opening Cart to get item count
+[INFO] 12/10/2026, 7:47:02 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:47:02 am -Element clicked successfully
+[INFO] 12/10/2026, 7:47:02 am -Getting text from element
+[INFO] 12/10/2026, 7:47:02 am -Cart item count: 1
+[INFO] 12/10/2026, 7:47:03 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 7:47:03 am -Navigating to URL: /
+[SUCCESS] 12/10/2026, 7:47:03 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 7:47:03 am -Login Page opened successfully
+[INFO] 12/10/2026, 7:47:03 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 7:47:03 am -Entering text: standard_user
+[INFO] 12/10/2026, 7:47:03 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 7:47:03 am -Navigating to URL: /
+[SUCCESS] 12/10/2026, 7:47:04 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 7:47:04 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 7:47:04 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 7:47:04 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:47:04 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 7:47:04 am -Login Page opened successfully
+[INFO] 12/10/2026, 7:47:04 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 7:47:04 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 7:47:04 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:47:04 am -Entered User and Password sucessfully
+[INFO] 12/10/2026, 7:47:04 am -Verifying Product Page
+[SUCCESS] 12/10/2026, 7:47:04 am -Product Page verified successfully
+[INFO] 12/10/2026, 7:47:04 am -Getting total number of products
+[SUCCESS] 12/10/2026, 7:47:04 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 7:47:04 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 7:47:04 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 7:47:04 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:47:04 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:47:04 am -Entered User and Password sucessfully
+[INFO] 12/10/2026, 7:47:04 am -Adding product to cart: Sauce Labs Backpack
+[INFO] 12/10/2026, 7:47:04 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:47:04 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:47:04 am -Sauce Labs Backpack added to cart successfully
+[INFO] 12/10/2026, 7:47:04 am -Getting cart item count
+[INFO] 12/10/2026, 7:47:04 am -Getting text from element
+[INFO] 12/10/2026, 7:47:04 am -Products currently in cart: 1
+[INFO] 12/10/2026, 7:50:43 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 7:50:43 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 7:50:43 am -Navigating to URL: /
+[INFO] 12/10/2026, 7:50:43 am -Navigating to URL: /
+[INFO] 12/10/2026, 7:50:43 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 7:50:43 am -Navigating to URL: /
+[INFO] 12/10/2026, 7:50:43 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 7:50:43 am -Navigating to URL: /
+[SUCCESS] 12/10/2026, 7:50:46 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 7:50:46 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 7:50:46 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 7:50:46 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 7:50:46 am -Login Page opened successfully
+[SUCCESS] 12/10/2026, 7:50:46 am -Login Page opened successfully
+[SUCCESS] 12/10/2026, 7:50:46 am -Login Page opened successfully
+[SUCCESS] 12/10/2026, 7:50:46 am -Login Page opened successfully
+[INFO] 12/10/2026, 7:50:46 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 7:50:46 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 7:50:46 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 7:50:46 am -Entering text: standard_user
+[INFO] 12/10/2026, 7:50:46 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 7:50:46 am -Entering text: standard_user
+[INFO] 12/10/2026, 7:50:46 am -Entering text: standard_user
+[INFO] 12/10/2026, 7:50:46 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 7:50:48 am -Text entered successfully: standard_user
+[SUCCESS] 12/10/2026, 7:50:48 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 7:50:48 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 7:50:48 am -Text entered successfully: standard_user
+[SUCCESS] 12/10/2026, 7:50:48 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 7:50:48 am -Entering text: secret_sauce
+[INFO] 12/10/2026, 7:50:48 am -Entering text: secret_sauce
+[INFO] 12/10/2026, 7:50:48 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 7:50:48 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 7:50:48 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:50:48 am -Text entered successfully: secret_sauce
+[SUCCESS] 12/10/2026, 7:50:48 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 7:50:48 am -Clicking on element
+[INFO] 12/10/2026, 7:50:48 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:50:48 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 7:50:48 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:50:48 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:50:48 am -Entered User and Password sucessfully
+[INFO] 12/10/2026, 7:50:48 am -Adding product to cart: Sauce Labs Backpack
+[INFO] 12/10/2026, 7:50:48 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:50:48 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:50:48 am -Entered User and Password sucessfully
+[SUCCESS] 12/10/2026, 7:50:48 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:50:48 am -Entered User and Password sucessfully
+[INFO] 12/10/2026, 7:50:48 am -Opening Cart Page
+[INFO] 12/10/2026, 7:50:48 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:50:49 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:50:49 am -Entered User and Password sucessfully
+[INFO] 12/10/2026, 7:50:49 am -Adding product to cart: Sauce Labs Backpack
+[INFO] 12/10/2026, 7:50:49 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:50:49 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:50:49 am -Sauce Labs Backpack added to cart successfully
+[INFO] 12/10/2026, 7:50:49 am -Opening Cart to get item count
+[INFO] 12/10/2026, 7:50:49 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:50:49 am -Element clicked successfully
+[INFO] 12/10/2026, 7:50:49 am -Getting text from element
+[INFO] 12/10/2026, 7:50:49 am -Cart item count: 1
+[SUCCESS] 12/10/2026, 7:50:49 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:50:49 am -Sauce Labs Backpack added to cart successfully
+[INFO] 12/10/2026, 7:50:49 am -Starting checkout process
+[INFO] 12/10/2026, 7:50:49 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:50:49 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:50:49 am -Cart Page verified successfully
+[SUCCESS] 12/10/2026, 7:50:49 am -Element clicked successfully
+[INFO] 12/10/2026, 7:50:49 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:50:49 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:50:49 am -Checkout page opened successfully
+[INFO] 12/10/2026, 7:50:49 am -Entering checkout information for: Virat Kohli 400400
+[INFO] 12/10/2026, 7:50:49 am -Entering text: Virat
+[SUCCESS] 12/10/2026, 7:50:49 am -Text entered successfully: Virat
+[INFO] 12/10/2026, 7:50:49 am -Entering text: Kohli
+[SUCCESS] 12/10/2026, 7:50:49 am -Text entered successfully: Kohli
+[INFO] 12/10/2026, 7:50:49 am -Entering text: 400400
+[SUCCESS] 12/10/2026, 7:50:49 am -Text entered successfully: 400400
+[INFO] 12/10/2026, 7:50:49 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:50:49 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:50:49 am -Checkout information submitted successfully
+[INFO] 12/10/2026, 7:50:49 am -Getting final order total
+[INFO] 12/10/2026, 7:50:49 am -Getting text from element
+[INFO] 12/10/2026, 7:50:49 am -Final order total: Total: $32.39
+[INFO] 12/10/2026, 7:50:49 am -Completing the order
+[INFO] 12/10/2026, 7:50:49 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:50:50 am -Element clicked successfully
+[INFO] 12/10/2026, 7:50:50 am -Getting text from element
+[SUCCESS] 12/10/2026, 7:50:50 am -Order completed successfully: Thank you for your order!
+[INFO] 12/10/2026, 7:50:50 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 7:50:50 am -Navigating to URL: /
+[SUCCESS] 12/10/2026, 7:50:50 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 7:50:50 am -Login Page opened successfully
+[INFO] 12/10/2026, 7:50:50 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 7:50:50 am -Entering text: standard_user
+[INFO] 12/10/2026, 7:50:50 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 7:50:50 am -Navigating to URL: /
+[SUCCESS] 12/10/2026, 7:50:51 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 7:50:51 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 7:50:51 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 7:50:51 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:50:51 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:50:51 am -Entered User and Password sucessfully
+[INFO] 12/10/2026, 7:50:51 am -Verifying Product Page
+[SUCCESS] 12/10/2026, 7:50:51 am -Product Page verified successfully
+[INFO] 12/10/2026, 7:50:51 am -Getting total number of products
+[SUCCESS] 12/10/2026, 7:50:51 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 7:50:51 am -Login Page opened successfully
+[INFO] 12/10/2026, 7:50:51 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 7:50:51 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 7:50:51 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 7:50:51 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 7:50:51 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 7:50:51 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:50:52 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:50:52 am -Entered User and Password sucessfully
+[INFO] 12/10/2026, 7:50:52 am -Adding product to cart: Sauce Labs Backpack
+[INFO] 12/10/2026, 7:50:52 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:50:52 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:50:52 am -Sauce Labs Backpack added to cart successfully
+[INFO] 12/10/2026, 7:50:52 am -Getting cart item count
+[INFO] 12/10/2026, 7:50:52 am -Getting text from element
+[INFO] 12/10/2026, 7:50:52 am -Products currently in cart: 1
+[INFO] 12/10/2026, 7:52:32 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 7:52:32 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 7:52:33 am -Navigating to URL: /
+[INFO] 12/10/2026, 7:52:33 am -Navigating to URL: /
+[INFO] 12/10/2026, 7:52:33 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 7:52:32 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 7:52:33 am -Navigating to URL: /
+[INFO] 12/10/2026, 7:52:33 am -Navigating to URL: /
+[SUCCESS] 12/10/2026, 7:52:35 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 7:52:35 am -Login Page opened successfully
+[INFO] 12/10/2026, 7:52:35 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 7:52:35 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 7:52:35 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 7:52:35 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 7:52:35 am -Login Page opened successfully
+[SUCCESS] 12/10/2026, 7:52:35 am -Login Page opened successfully
+[INFO] 12/10/2026, 7:52:35 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 7:52:35 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 7:52:35 am -Entering text: standard_user
+[INFO] 12/10/2026, 7:52:35 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 7:52:35 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 7:52:35 am -Login Page opened successfully
+[INFO] 12/10/2026, 7:52:35 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 7:52:35 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 7:52:35 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 7:52:35 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 7:52:35 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 7:52:35 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 7:52:35 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 7:52:35 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 7:52:35 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 7:52:35 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 7:52:35 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 7:52:35 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:52:35 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 7:52:35 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:52:35 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 7:52:35 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:52:36 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:52:36 am -Entered User and Password sucessfully
+[INFO] 12/10/2026, 7:52:36 am -Adding product to cart: Sauce Labs Backpack1
+[ERROR] 12/10/2026, 7:52:36 am -Product not configured:❌ Sauce Labs Backpack1
+[SUCCESS] 12/10/2026, 7:52:36 am -Sauce Labs Backpack1 added to cart successfully
+[INFO] 12/10/2026, 7:52:36 am -Opening Cart to get item count
+[INFO] 12/10/2026, 7:52:36 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:52:36 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:52:36 am -Entered User and Password sucessfully
+[INFO] 12/10/2026, 7:52:36 am -Adding product to cart: Sauce Labs Backpack
+[INFO] 12/10/2026, 7:52:36 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:52:36 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:52:36 am -Entered User and Password sucessfully
+[INFO] 12/10/2026, 7:52:36 am -Opening Cart Page
+[INFO] 12/10/2026, 7:52:36 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:52:36 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:52:36 am -Sauce Labs Backpack added to cart successfully
+[INFO] 12/10/2026, 7:52:36 am -Starting checkout process
+[INFO] 12/10/2026, 7:52:36 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:52:36 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:52:36 am -Element clicked successfully
+[INFO] 12/10/2026, 7:52:36 am -Getting text from element
+[SUCCESS] 12/10/2026, 7:52:36 am -Cart Page verified successfully
+[SUCCESS] 12/10/2026, 7:52:36 am -Element clicked successfully
+[INFO] 12/10/2026, 7:52:36 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:52:36 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 7:52:36 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:52:36 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:52:36 am -Checkout page opened successfully
+[INFO] 12/10/2026, 7:52:36 am -Entering checkout information for: Virat Kohli 400400
+[INFO] 12/10/2026, 7:52:36 am -Entering text: Virat
+[SUCCESS] 12/10/2026, 7:52:36 am -Text entered successfully: Virat
+[INFO] 12/10/2026, 7:52:36 am -Entering text: Kohli
+[SUCCESS] 12/10/2026, 7:52:36 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:52:36 am -Entered User and Password sucessfully
+[SUCCESS] 12/10/2026, 7:52:37 am -Text entered successfully: Kohli
+[INFO] 12/10/2026, 7:52:37 am -Entering text: 400400
+[SUCCESS] 12/10/2026, 7:52:37 am -Text entered successfully: 400400
+[INFO] 12/10/2026, 7:52:37 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:52:37 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:52:37 am -Checkout information submitted successfully
+[INFO] 12/10/2026, 7:52:37 am -Getting final order total
+[INFO] 12/10/2026, 7:52:37 am -Getting text from element
+[INFO] 12/10/2026, 7:52:37 am -Final order total: Total: $32.39
+[INFO] 12/10/2026, 7:52:37 am -Completing the order
+[INFO] 12/10/2026, 7:52:37 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:52:37 am -Element clicked successfully
+[INFO] 12/10/2026, 7:52:37 am -Getting text from element
+[SUCCESS] 12/10/2026, 7:52:37 am -Order completed successfully: Thank you for your order!
+[INFO] 12/10/2026, 7:52:38 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 7:52:38 am -Navigating to URL: /
+[SUCCESS] 12/10/2026, 7:52:38 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 7:52:38 am -Login Page opened successfully
+[INFO] 12/10/2026, 7:52:38 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 7:52:38 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 7:52:38 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 7:52:38 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 7:52:38 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 7:52:38 am -Clicking on element
+[INFO] 12/10/2026, 7:52:38 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 7:52:38 am -Navigating to URL: /
+[SUCCESS] 12/10/2026, 7:52:38 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:52:38 am -Entered User and Password sucessfully
+[INFO] 12/10/2026, 7:52:38 am -Verifying Product Page
+[SUCCESS] 12/10/2026, 7:52:38 am -Product Page verified successfully
+[INFO] 12/10/2026, 7:52:38 am -Getting total number of products
+[SUCCESS] 12/10/2026, 7:52:39 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 7:52:39 am -Login Page opened successfully
+[INFO] 12/10/2026, 7:52:39 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 7:52:39 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 7:52:39 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 7:52:39 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 7:52:39 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 7:52:39 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:52:39 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:52:39 am -Entered User and Password sucessfully
+[INFO] 12/10/2026, 7:52:39 am -Adding product to cart: Sauce Labs Backpack
+[INFO] 12/10/2026, 7:52:39 am -Clicking on element
+[SUCCESS] 12/10/2026, 7:52:39 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 7:52:39 am -Sauce Labs Backpack added to cart successfully
+[INFO] 12/10/2026, 7:52:39 am -Getting cart item count
+[INFO] 12/10/2026, 7:52:39 am -Getting text from element
+[INFO] 12/10/2026, 7:52:39 am -Products currently in cart: 1
+[INFO] 12/10/2026, 10:21:21 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 10:21:22 am -Navigating to URL: /
+[INFO] 12/10/2026, 10:21:21 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 10:21:22 am -Navigating to URL: /
+[INFO] 12/10/2026, 10:21:21 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 10:21:22 am -Navigating to URL: /
+[INFO] 12/10/2026, 10:21:21 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 10:21:22 am -Navigating to URL: /
+[SUCCESS] 12/10/2026, 10:21:22 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 10:21:22 am -Login Page opened successfully
+[INFO] 12/10/2026, 10:21:22 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 10:21:22 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 10:21:22 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 10:21:22 am -Login Page opened successfully
+[INFO] 12/10/2026, 10:21:22 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 10:21:22 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 10:21:22 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 10:21:22 am -Login Page opened successfully
+[INFO] 12/10/2026, 10:21:22 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 10:21:22 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 10:21:23 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 10:21:23 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 10:21:23 am -Text entered successfully: standard_user
+[SUCCESS] 12/10/2026, 10:21:23 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 10:21:23 am -Entering text: secret_sauce
+[INFO] 12/10/2026, 10:21:23 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 10:21:23 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 10:21:23 am -Clicking on element
+[SUCCESS] 12/10/2026, 10:21:23 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 10:21:23 am -Clicking on element
+[SUCCESS] 12/10/2026, 10:21:23 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 10:21:23 am -Login Page opened successfully
+[INFO] 12/10/2026, 10:21:23 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 10:21:23 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 10:21:23 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 10:21:23 am -Entered User and Password sucessfully
+[INFO] 12/10/2026, 10:21:23 am -Adding product to cart: Sauce Labs Backpack1
+[ERROR] 12/10/2026, 10:21:23 am -Product not configured:❌ Sauce Labs Backpack1
+[SUCCESS] 12/10/2026, 10:21:23 am -Sauce Labs Backpack1 added to cart successfully
+[INFO] 12/10/2026, 10:21:23 am -Opening Cart to get item count
+[INFO] 12/10/2026, 10:21:23 am -Clicking on element
+[SUCCESS] 12/10/2026, 10:21:23 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 10:21:23 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 10:21:23 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 10:21:23 am -Clicking on element
+[SUCCESS] 12/10/2026, 10:21:23 am -Element clicked successfully
+[INFO] 12/10/2026, 10:21:23 am -Getting text from element
+[SUCCESS] 12/10/2026, 10:21:23 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 10:21:23 am -Entered User and Password sucessfully
+[INFO] 12/10/2026, 10:21:23 am -Adding product to cart: Sauce Labs Backpack
+[INFO] 12/10/2026, 10:21:23 am -Clicking on element
+[SUCCESS] 12/10/2026, 10:21:24 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 10:21:24 am -Entered User and Password sucessfully
+[INFO] 12/10/2026, 10:21:24 am -Opening Cart Page
+[INFO] 12/10/2026, 10:21:24 am -Clicking on element
+[SUCCESS] 12/10/2026, 10:21:24 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 10:21:24 am -Clicking on element
+[SUCCESS] 12/10/2026, 10:21:24 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 10:21:24 am -Entered User and Password sucessfully
+[SUCCESS] 12/10/2026, 10:21:24 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 10:21:24 am -Sauce Labs Backpack added to cart successfully
+[INFO] 12/10/2026, 10:21:24 am -Starting checkout process
+[INFO] 12/10/2026, 10:21:24 am -Clicking on element
+[SUCCESS] 12/10/2026, 10:21:24 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 10:21:24 am -Cart Page verified successfully
+[SUCCESS] 12/10/2026, 10:21:24 am -Element clicked successfully
+[INFO] 12/10/2026, 10:21:24 am -Clicking on element
+[SUCCESS] 12/10/2026, 10:21:24 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 10:21:24 am -Checkout page opened successfully
+[INFO] 12/10/2026, 10:21:24 am -Entering checkout information for: Virat Kohli 400400
+[INFO] 12/10/2026, 10:21:24 am -Entering text: Virat
+[SUCCESS] 12/10/2026, 10:21:24 am -Text entered successfully: Virat
+[INFO] 12/10/2026, 10:21:24 am -Entering text: Kohli
+[SUCCESS] 12/10/2026, 10:21:24 am -Text entered successfully: Kohli
+[INFO] 12/10/2026, 10:21:24 am -Entering text: 400400
+[SUCCESS] 12/10/2026, 10:21:24 am -Text entered successfully: 400400
+[INFO] 12/10/2026, 10:21:24 am -Clicking on element
+[SUCCESS] 12/10/2026, 10:21:24 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 10:21:24 am -Checkout information submitted successfully
+[INFO] 12/10/2026, 10:21:24 am -Getting final order total
+[INFO] 12/10/2026, 10:21:24 am -Getting text from element
+[INFO] 12/10/2026, 10:21:25 am -Final order total: Total: $32.39
+[INFO] 12/10/2026, 10:21:25 am -Completing the order
+[INFO] 12/10/2026, 10:21:25 am -Clicking on element
+[SUCCESS] 12/10/2026, 10:21:25 am -Element clicked successfully
+[INFO] 12/10/2026, 10:21:25 am -Getting text from element
+[SUCCESS] 12/10/2026, 10:21:25 am -Order completed successfully: Thank you for your order!
+[INFO] 12/10/2026, 10:21:27 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 10:21:27 am -Navigating to URL: /
+[INFO] 12/10/2026, 10:21:27 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 10:21:27 am -Navigating to URL: /
+[SUCCESS] 12/10/2026, 10:21:27 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 10:21:27 am -Login Page opened successfully
+[INFO] 12/10/2026, 10:21:27 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 10:21:27 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 10:21:27 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 10:21:27 am -Login Page opened successfully
+[INFO] 12/10/2026, 10:21:27 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 10:21:27 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 10:21:27 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 10:21:27 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 10:21:27 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 10:21:27 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 10:21:27 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 10:21:27 am -Clicking on element
+[SUCCESS] 12/10/2026, 10:21:27 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 10:21:27 am -Clicking on element
+[SUCCESS] 12/10/2026, 10:21:28 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 10:21:28 am -Entered User and Password sucessfully
+[INFO] 12/10/2026, 10:21:28 am -Verifying Product Page
+[SUCCESS] 12/10/2026, 10:21:28 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 10:21:28 am -Entered User and Password sucessfully
+[INFO] 12/10/2026, 10:21:28 am -Adding product to cart: Sauce Labs Backpack
+[INFO] 12/10/2026, 10:21:28 am -Clicking on element
+[SUCCESS] 12/10/2026, 10:21:28 am -Product Page verified successfully
+[INFO] 12/10/2026, 10:21:28 am -Getting total number of products
+[SUCCESS] 12/10/2026, 10:21:28 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 10:21:28 am -Sauce Labs Backpack added to cart successfully
+[INFO] 12/10/2026, 10:21:28 am -Getting cart item count
+[INFO] 12/10/2026, 10:21:28 am -Getting text from element
+[INFO] 12/10/2026, 10:21:28 am -Products currently in cart: 1
+[INFO] 12/10/2026, 10:26:13 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 10:26:13 am -Navigating to URL: /
+[INFO] 12/10/2026, 10:26:13 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 10:26:13 am -Navigating to URL: /
+[INFO] 12/10/2026, 10:26:13 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 10:26:13 am -Navigating to URL: /
+[INFO] 12/10/2026, 10:26:13 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 10:26:13 am -Navigating to URL: /
+[SUCCESS] 12/10/2026, 10:26:14 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 10:26:14 am -Login Page opened successfully
+[INFO] 12/10/2026, 10:26:14 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 10:26:14 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 10:26:14 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 10:26:14 am -Login Page opened successfully
+[INFO] 12/10/2026, 10:26:14 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 10:26:14 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 10:26:14 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 10:26:14 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 10:26:15 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 10:26:15 am -Login Page opened successfully
+[INFO] 12/10/2026, 10:26:15 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 10:26:15 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 10:26:15 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 10:26:15 am -Login Page opened successfully
+[INFO] 12/10/2026, 10:26:15 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 10:26:15 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 10:26:15 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 10:26:15 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 10:26:15 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 10:26:15 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 10:26:15 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 10:26:15 am -Clicking on element
+[SUCCESS] 12/10/2026, 10:26:15 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 10:26:15 am -Clicking on element
+[SUCCESS] 12/10/2026, 10:26:15 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 10:26:15 am -Clicking on element
+[SUCCESS] 12/10/2026, 10:26:16 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 10:26:16 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 10:26:16 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 10:26:16 am -Clicking on element
+[SUCCESS] 12/10/2026, 10:26:16 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 10:26:16 am -Entered User and Password sucessfully
+[SUCCESS] 12/10/2026, 10:26:16 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 10:26:16 am -Entered User and Password sucessfully
+[SUCCESS] 12/10/2026, 10:26:16 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 10:26:16 am -Entered User and Password sucessfully
+[INFO] 12/10/2026, 10:26:16 am -Adding product to cart: Sauce Labs Backpack
+[INFO] 12/10/2026, 10:26:16 am -Clicking on element
+[INFO] 12/10/2026, 10:26:16 am -Opening Cart Page
+[INFO] 12/10/2026, 10:26:16 am -Clicking on element
+[INFO] 12/10/2026, 10:26:16 am -Adding product to cart: Sauce Labs Backpack
+[INFO] 12/10/2026, 10:26:16 am -Clicking on element
+[SUCCESS] 12/10/2026, 10:26:16 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 10:26:16 am -Entered User and Password sucessfully
+[SUCCESS] 12/10/2026, 10:26:17 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 10:26:17 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 10:26:17 am -Sauce Labs Backpack added to cart successfully
+[SUCCESS] 12/10/2026, 10:26:17 am -Sauce Labs Backpack added to cart successfully
+[INFO] 12/10/2026, 10:26:17 am -Opening Cart to get item count
+[INFO] 12/10/2026, 10:26:17 am -Clicking on element
+[INFO] 12/10/2026, 10:26:17 am -Starting checkout process
+[INFO] 12/10/2026, 10:26:17 am -Clicking on element
+[SUCCESS] 12/10/2026, 10:26:17 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 10:26:17 am -Cart Page verified successfully
+[SUCCESS] 12/10/2026, 10:26:17 am -Element clicked successfully
+[INFO] 12/10/2026, 10:26:17 am -Getting text from element
+[INFO] 12/10/2026, 10:26:17 am -Cart item count: 1
+[SUCCESS] 12/10/2026, 10:26:17 am -Element clicked successfully
+[INFO] 12/10/2026, 10:26:17 am -Clicking on element
+[SUCCESS] 12/10/2026, 10:26:17 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 10:26:17 am -Checkout page opened successfully
+[INFO] 12/10/2026, 10:26:17 am -Entering checkout information for: Virat Kohli 400400
+[INFO] 12/10/2026, 10:26:17 am -Entering text: Virat
+[SUCCESS] 12/10/2026, 10:26:17 am -Text entered successfully: Virat
+[INFO] 12/10/2026, 10:26:17 am -Entering text: Kohli
+[SUCCESS] 12/10/2026, 10:26:17 am -Text entered successfully: Kohli
+[INFO] 12/10/2026, 10:26:17 am -Entering text: 400400
+[SUCCESS] 12/10/2026, 10:26:17 am -Text entered successfully: 400400
+[INFO] 12/10/2026, 10:26:17 am -Clicking on element
+[SUCCESS] 12/10/2026, 10:26:17 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 10:26:17 am -Checkout information submitted successfully
+[INFO] 12/10/2026, 10:26:17 am -Getting final order total
+[INFO] 12/10/2026, 10:26:17 am -Getting text from element
+[INFO] 12/10/2026, 10:26:17 am -Final order total: Total: $32.39
+[INFO] 12/10/2026, 10:26:17 am -Completing the order
+[INFO] 12/10/2026, 10:26:17 am -Clicking on element
+[SUCCESS] 12/10/2026, 10:26:18 am -Element clicked successfully
+[INFO] 12/10/2026, 10:26:18 am -Getting text from element
+[SUCCESS] 12/10/2026, 10:26:18 am -Order completed successfully: Thank you for your order!
+[INFO] 12/10/2026, 10:26:18 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 10:26:18 am -Navigating to URL: /
+[INFO] 12/10/2026, 10:26:18 am -Opening SauceDemo Login Page
+[INFO] 12/10/2026, 10:26:18 am -Navigating to URL: /
+[SUCCESS] 12/10/2026, 10:26:19 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 10:26:19 am -Login Page opened successfully
+[INFO] 12/10/2026, 10:26:19 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 10:26:19 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 10:26:19 am -Successfully navigated to: /
+[SUCCESS] 12/10/2026, 10:26:19 am -Login Page opened successfully
+[INFO] 12/10/2026, 10:26:19 am -Attempting login with username: standard_user
+[INFO] 12/10/2026, 10:26:19 am -Entering text: standard_user
+[SUCCESS] 12/10/2026, 10:26:19 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 10:26:19 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 10:26:19 am -Text entered successfully: standard_user
+[INFO] 12/10/2026, 10:26:19 am -Entering text: secret_sauce
+[SUCCESS] 12/10/2026, 10:26:19 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 10:26:19 am -Clicking on element
+[SUCCESS] 12/10/2026, 10:26:19 am -Text entered successfully: secret_sauce
+[INFO] 12/10/2026, 10:26:19 am -Clicking on element
+[SUCCESS] 12/10/2026, 10:26:19 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 10:26:19 am -Entered User and Password sucessfully
+[INFO] 12/10/2026, 10:26:19 am -Verifying Product Page
+[SUCCESS] 12/10/2026, 10:26:19 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 10:26:19 am -Entered User and Password sucessfully
+[INFO] 12/10/2026, 10:26:19 am -Adding product to cart: Sauce Labs Backpack
+[INFO] 12/10/2026, 10:26:19 am -Clicking on element
+[SUCCESS] 12/10/2026, 10:26:19 am -Product Page verified successfully
+[INFO] 12/10/2026, 10:26:19 am -Getting total number of products
+[SUCCESS] 12/10/2026, 10:26:20 am -Element clicked successfully
+[SUCCESS] 12/10/2026, 10:26:20 am -Sauce Labs Backpack added to cart successfully
+[INFO] 12/10/2026, 10:26:20 am -Getting cart item count
+[INFO] 12/10/2026, 10:26:20 am -Getting text from element
+[INFO] 12/10/2026, 10:26:20 am -Products currently in cart: 1
+[INFO] 1/12/2026, 10:00:19 am -Opening SauceDemo Login Page
+[INFO] 1/12/2026, 10:00:23 am -Navigating to URL: /
+[SUCCESS] 1/12/2026, 10:00:24 am -Successfully navigated to: /
+[SUCCESS] 1/12/2026, 10:00:24 am -Login Page opened successfully
+[INFO] 1/12/2026, 10:00:24 am -Attempting login with username: standard_user
+[INFO] 1/12/2026, 10:00:24 am -Entering text: standard_user
+[SUCCESS] 1/12/2026, 10:00:25 am -Text entered successfully: standard_user
+[INFO] 1/12/2026, 10:00:25 am -Entering text: secret_sauce
+[SUCCESS] 1/12/2026, 10:00:25 am -Text entered successfully: secret_sauce
+[INFO] 1/12/2026, 10:00:25 am -Clicking on element
+[SUCCESS] 1/12/2026, 10:00:26 am -Element clicked successfully
+[SUCCESS] 1/12/2026, 10:00:26 am -Entered User and Password sucessfully
+[INFO] 3/12/2026, 10:30:52 am -Opening SauceDemo Login Page
+[INFO] 3/12/2026, 10:31:05 am -Navigating to URL: /
+[SUCCESS] 3/12/2026, 10:31:07 am -Successfully navigated to: /
+[SUCCESS] 3/12/2026, 10:31:07 am -Login Page opened successfully
+[INFO] 3/12/2026, 10:31:07 am -Attempting login with username: standard_user
+[INFO] 3/12/2026, 10:31:07 am -Entering text: standard_user
+[SUCCESS] 3/12/2026, 10:31:09 am -Text entered successfully: standard_user
+[INFO] 3/12/2026, 10:31:09 am -Entering text: secret_sauce
+[SUCCESS] 3/12/2026, 10:31:09 am -Text entered successfully: secret_sauce
+[INFO] 3/12/2026, 10:31:09 am -Clicking on element
+[SUCCESS] 3/12/2026, 10:31:41 am -Element clicked successfully
+[SUCCESS] 3/12/2026, 10:31:41 am -Entered User and Password sucessfully
