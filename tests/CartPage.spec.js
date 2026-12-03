@@ -37,6 +37,4 @@ test.describe("Verify cart", ()=>{
 
     })
 
-
-
 })
