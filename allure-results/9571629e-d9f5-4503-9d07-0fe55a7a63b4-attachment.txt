@@ -1,0 +1,19 @@
+[INFO] 5/12/2026, 12:11:58 pm -Opening SauceDemo Login Page
+[INFO] 5/12/2026, 12:11:58 pm -Navigating to URL: /
+[SUCCESS] 5/12/2026, 12:12:00 pm -Successfully navigated to: /
+[SUCCESS] 5/12/2026, 12:12:00 pm -Login Page opened successfully
+[INFO] 5/12/2026, 12:12:00 pm -Attempting login with username: standard_user
+[INFO] 5/12/2026, 12:12:00 pm -Entering text: standard_user
+[SUCCESS] 5/12/2026, 12:12:00 pm -Text entered successfully: standard_user
+[INFO] 5/12/2026, 12:12:00 pm -Entering text: secret_sauce
+[SUCCESS] 5/12/2026, 12:12:00 pm -Text entered successfully: secret_sauce
+[INFO] 5/12/2026, 12:12:00 pm -Clicking on element
+[SUCCESS] 5/12/2026, 12:12:00 pm -Element clicked successfully
+[SUCCESS] 5/12/2026, 12:12:00 pm -Entered User and Password sucessfully
+[INFO] 5/12/2026, 12:12:00 pm -Adding product to cart: Sauce Labs Backpack
+[INFO] 5/12/2026, 12:12:00 pm -Clicking on element
+[SUCCESS] 5/12/2026, 12:12:01 pm -Element clicked successfully
+[SUCCESS] 5/12/2026, 12:12:01 pm -Sauce Labs Backpack added to cart successfully
+[INFO] 5/12/2026, 12:12:01 pm -Getting cart item count
+[INFO] 5/12/2026, 12:12:01 pm -Getting text from element
+[INFO] 5/12/2026, 12:12:01 pm -Products currently in cart: 1

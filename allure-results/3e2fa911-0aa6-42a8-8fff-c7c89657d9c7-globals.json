@@ -1,0 +1,1 @@
+{"attachments":[],"errors":[{"message":"afterEach hook failed: TypeError: Cannot read properties of null (reading 'screenshot')","trace":"TypeError: Cannot read properties of null (reading 'screenshot')\n    at D:\\JavaScript_With_Playwright\\Playwright_Framework\\Morning_Playwright_Framework\\Fixtures\\testFixctures.js:68:34","timestamp":1796446831446}]}
