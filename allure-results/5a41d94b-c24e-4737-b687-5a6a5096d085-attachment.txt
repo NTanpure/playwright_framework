@@ -1,0 +1,12 @@
+[INFO] 11/12/2026, 4:02:10 pm -Opening SauceDemo Login Page
+[INFO] 11/12/2026, 4:02:11 pm -Navigating to URL: /
+[SUCCESS] 11/12/2026, 4:02:13 pm -Successfully navigated to: /
+[SUCCESS] 11/12/2026, 4:02:13 pm -Login Page opened successfully
+[INFO] 11/12/2026, 4:02:13 pm -Attempting login with username: standard_user
+[INFO] 11/12/2026, 4:02:13 pm -Entering text: standard_user
+[SUCCESS] 11/12/2026, 4:02:13 pm -Text entered successfully: standard_user
+[INFO] 11/12/2026, 4:02:13 pm -Entering text: secret_sauce
+[SUCCESS] 11/12/2026, 4:02:13 pm -Text entered successfully: secret_sauce
+[INFO] 11/12/2026, 4:02:14 pm -Clicking on element
+[SUCCESS] 11/12/2026, 4:02:14 pm -Element clicked successfully
+[SUCCESS] 11/12/2026, 4:02:14 pm -Entered User and Password sucessfully
