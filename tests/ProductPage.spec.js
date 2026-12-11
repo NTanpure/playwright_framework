@@ -22,7 +22,7 @@ test.describe("Verify Products", ()=>{
 
         await productPage.addproduct("Sauce Labs Backpack")
         let count = await productPage.getCartCount()  //"1"
-        await expect(count).toBe("1")
+        await expect(count).toBe("1",{timeout:10000});
 
     })
 

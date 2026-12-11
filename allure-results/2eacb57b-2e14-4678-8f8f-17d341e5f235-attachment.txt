@@ -1,0 +1,8 @@
+[INFO] 5/12/2026, 12:14:19 pm -Opening SauceDemo Login Page
+[INFO] 5/12/2026, 12:14:19 pm -Navigating to URL: /
+[SUCCESS] 5/12/2026, 12:14:45 pm -Successfully navigated to: /
+[SUCCESS] 5/12/2026, 12:14:45 pm -Login Page opened successfully
+[INFO] 5/12/2026, 12:14:45 pm -Attempting login with username: standard_user
+[INFO] 5/12/2026, 12:14:45 pm -Entering text: standard_user
+Test failed
+Taking Screenshot

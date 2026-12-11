@@ -1,0 +1,5 @@
+[INFO] 5/12/2026, 10:45:58 am -Opening SauceDemo Login Page
+[INFO] 5/12/2026, 10:45:58 am -Navigating to URL: /
+Test failed
+Taking Screenshot
+Screenshot Attached to Allure

@@ -1,0 +1,4 @@
+[INFO] 5/12/2026, 12:17:51 pm -Opening SauceDemo Login Page
+[INFO] 5/12/2026, 12:17:51 pm -Navigating to URL: /
+Test failed
+Taking Screenshot

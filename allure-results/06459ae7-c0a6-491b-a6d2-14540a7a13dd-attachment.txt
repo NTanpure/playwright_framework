@@ -1,0 +1,28 @@
+[INFO] 5/12/2026, 12:14:28 pm -Opening SauceDemo Login Page
+[INFO] 5/12/2026, 12:14:28 pm -Navigating to URL: /
+[SUCCESS] 5/12/2026, 12:14:42 pm -Successfully navigated to: /
+[SUCCESS] 5/12/2026, 12:14:42 pm -Login Page opened successfully
+[INFO] 5/12/2026, 12:14:42 pm -Attempting login with username: standard_user
+[INFO] 5/12/2026, 12:14:42 pm -Entering text: standard_user
+[SUCCESS] 5/12/2026, 12:14:43 pm -Text entered successfully: standard_user
+[INFO] 5/12/2026, 12:14:43 pm -Entering text: secret_sauce
+[SUCCESS] 5/12/2026, 12:14:43 pm -Text entered successfully: secret_sauce
+[INFO] 5/12/2026, 12:14:44 pm -Clicking on element
+[SUCCESS] 5/12/2026, 12:14:44 pm -Element clicked successfully
+[SUCCESS] 5/12/2026, 12:14:44 pm -Entered User and Password sucessfully
+[INFO] 5/12/2026, 12:14:44 pm -Adding product to cart: Sauce Labs Backpack
+[INFO] 5/12/2026, 12:14:44 pm -Clicking on element
+[SUCCESS] 5/12/2026, 12:14:46 pm -Element clicked successfully
+[SUCCESS] 5/12/2026, 12:14:46 pm -Sauce Labs Backpack added to cart successfully
+[INFO] 5/12/2026, 12:14:46 pm -Starting checkout process
+[INFO] 5/12/2026, 12:14:46 pm -Clicking on element
+[SUCCESS] 5/12/2026, 12:14:46 pm -Element clicked successfully
+[INFO] 5/12/2026, 12:14:46 pm -Clicking on element
+[SUCCESS] 5/12/2026, 12:14:46 pm -Element clicked successfully
+[SUCCESS] 5/12/2026, 12:14:46 pm -Checkout page opened successfully
+[INFO] 5/12/2026, 12:14:46 pm -Entering checkout information for: Virat Kohli 400400
+[INFO] 5/12/2026, 12:14:46 pm -Entering text: Virat
+[SUCCESS] 5/12/2026, 12:14:46 pm -Text entered successfully: Virat
+[INFO] 5/12/2026, 12:14:46 pm -Entering text: Kohli
+Test failed
+Taking Screenshot

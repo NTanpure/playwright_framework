@@ -1,0 +1,40 @@
+[INFO] 6/12/2026, 9:00:53 pm -Opening SauceDemo Login Page
+[INFO] 6/12/2026, 9:00:53 pm -Navigating to URL: /
+[SUCCESS] 6/12/2026, 9:00:59 pm -Successfully navigated to: /
+[SUCCESS] 6/12/2026, 9:00:59 pm -Login Page opened successfully
+[INFO] 6/12/2026, 9:00:59 pm -Attempting login with username: standard_user
+[INFO] 6/12/2026, 9:00:59 pm -Entering text: standard_user
+[SUCCESS] 6/12/2026, 9:01:00 pm -Text entered successfully: standard_user
+[INFO] 6/12/2026, 9:01:00 pm -Entering text: secret_sauce
+[SUCCESS] 6/12/2026, 9:01:00 pm -Text entered successfully: secret_sauce
+[INFO] 6/12/2026, 9:01:00 pm -Clicking on element
+[SUCCESS] 6/12/2026, 9:01:00 pm -Element clicked successfully
+[SUCCESS] 6/12/2026, 9:01:00 pm -Entered User and Password sucessfully
+[INFO] 6/12/2026, 9:01:00 pm -Adding product to cart: Sauce Labs Backpack
+[INFO] 6/12/2026, 9:01:00 pm -Clicking on element
+[SUCCESS] 6/12/2026, 9:01:00 pm -Element clicked successfully
+[SUCCESS] 6/12/2026, 9:01:00 pm -Sauce Labs Backpack added to cart successfully
+[INFO] 6/12/2026, 9:01:00 pm -Starting checkout process
+[INFO] 6/12/2026, 9:01:00 pm -Clicking on element
+[SUCCESS] 6/12/2026, 9:01:01 pm -Element clicked successfully
+[INFO] 6/12/2026, 9:01:01 pm -Clicking on element
+[SUCCESS] 6/12/2026, 9:01:01 pm -Element clicked successfully
+[SUCCESS] 6/12/2026, 9:01:01 pm -Checkout page opened successfully
+[INFO] 6/12/2026, 9:01:01 pm -Entering checkout information for: Virat Kohli 400400
+[INFO] 6/12/2026, 9:01:01 pm -Entering text: Virat
+[SUCCESS] 6/12/2026, 9:01:01 pm -Text entered successfully: Virat
+[INFO] 6/12/2026, 9:01:01 pm -Entering text: Kohli
+[SUCCESS] 6/12/2026, 9:01:01 pm -Text entered successfully: Kohli
+[INFO] 6/12/2026, 9:01:01 pm -Entering text: 400400
+[SUCCESS] 6/12/2026, 9:01:01 pm -Text entered successfully: 400400
+[INFO] 6/12/2026, 9:01:01 pm -Clicking on element
+[SUCCESS] 6/12/2026, 9:01:01 pm -Element clicked successfully
+[SUCCESS] 6/12/2026, 9:01:01 pm -Checkout information submitted successfully
+[INFO] 6/12/2026, 9:01:01 pm -Getting final order total
+[INFO] 6/12/2026, 9:01:01 pm -Getting text from element
+[INFO] 6/12/2026, 9:01:01 pm -Final order total: Total: $32.39
+[INFO] 6/12/2026, 9:01:01 pm -Completing the order
+[INFO] 6/12/2026, 9:01:01 pm -Clicking on element
+[SUCCESS] 6/12/2026, 9:01:02 pm -Element clicked successfully
+[INFO] 6/12/2026, 9:01:02 pm -Getting text from element
+[SUCCESS] 6/12/2026, 9:01:02 pm -Order completed successfully: Thank you for your order!
